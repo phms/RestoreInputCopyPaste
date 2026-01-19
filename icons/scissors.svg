@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <g fill="#F57C00">
+    <!-- Left blade -->
+    <ellipse cx="30" cy="35" rx="18" ry="22" stroke="#F57C00" stroke-width="4" fill="none"/>
+    <path d="M 42 50 L 90 95 L 80 105 L 30 55 Z"/>
+    <!-- Right blade -->
+    <ellipse cx="98" cy="35" rx="18" ry="22" stroke="#F57C00" stroke-width="4" fill="none"/>
+    <path d="M 86 50 L 38 95 L 48 105 L 98 55 Z"/>
+    <!-- Center pivot -->
+    <circle cx="64" cy="75" r="6" fill="#F57C00"/>
+  </g>
+</svg>
