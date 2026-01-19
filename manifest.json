@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Restore Input Copy Paste",
+    "version": "1.0",
+    "description": "Desbloqueia cópia, colagem e seleção de texto em sites que bloqueiam essas funcionalidades.",
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "action": {
+        "default_title": "Desbloquear Copiar/Colar"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    }
+}
